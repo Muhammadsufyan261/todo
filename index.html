@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Todo App - Firebase</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Firebase (compat) CDN -->
+  <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-database-compat.js"></script>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Todo App</h1>
+      <p class="muted">Realtime • Firebase Realtime Database</p>
+    </header>
+
+    <main class="card">
+      <form id="todo-form" class="row">
+        <input id="todo-input" placeholder="Add new todo..." />
+        <button id="add-btn" class="btn primary">Add</button>
+        <button id="save-btn" class="btn primary" style="display:none">Save</button>
+        <button id="cancel-btn" class="btn" style="display:none">Cancel</button>
+      </form>
+
+      <div class="row actions">
+        <h2>Todos</h2>
+        <div>
+          <button id="delete-all" class="btn danger">Delete All</button>
+        </div>
+      </div>
+
+      <div id="todos-list" class="list"></div>
+    </main>
+
+    <section class="card" style="margin-top:18px;">
+      <div class="row actions">
+        <h2>History</h2>
+        <div>
+          <button id="clear-history" class="btn">Clear History</button>
+        </div>
+      </div>
+      <div id="history-list" class="list"></div>
+    </section>
+
+    <footer class="muted" style="margin-top:18px;text-align:center;font-size:13px;">
+      Tip: Realtime database rules are set to test mode. Secure them for production.
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
